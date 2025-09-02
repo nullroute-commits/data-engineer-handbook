@@ -1,0 +1,28 @@
+# Core dependencies
+pandas>=2.0.0
+openpyxl>=3.1.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+pymysql>=1.1.0
+
+# CLI and user interface
+click>=8.1.0
+rich>=13.0.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Data processing and validation
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+pre-commit>=3.0.0
+
+# Documentation
+sphinx>=6.0.0
+sphinx-rtd-theme>=1.2.0
